@@ -3,6 +3,30 @@
    Tông màu: xanh đen / nâu gỗ đậm + vàng kim / ngọc bích. Mobile-first.
    ========================================================================== */
 
+@font-face {
+  font-family: "Noto Serif";
+  src: url("assets/fonts/NotoSerif-Regular.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Noto Serif";
+  src: url("assets/fonts/NotoSerif-Bold.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 700 900;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Noto Serif";
+  src: url("assets/fonts/NotoSerif-Italic.ttf") format("truetype");
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+}
+
 :root {
   --bg: #0a1412;
   --wood: #2b1d12;
@@ -24,9 +48,11 @@ html { -webkit-text-size-adjust: 100%; }
 body {
   margin: 0;
   min-height: 100vh;
-  font-family: "Noto Serif", "Source Serif Pro", Georgia, "Times New Roman", serif;
+  font-family: "Noto Serif", "Source Serif 4", "Lora", Georgia, "Times New Roman", serif;
   color: var(--text);
   line-height: 1.5;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
   background:
     radial-gradient(1200px 600px at 50% -10%, #17332f 0%, transparent 60%),
     radial-gradient(800px 500px at 100% 100%, #2a1b10 0%, transparent 55%),
