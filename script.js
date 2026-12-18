@@ -23,7 +23,7 @@ const DEBUG_MODE = false;
    [CẤU HÌNH 2] LINK GOOGLE FORM xác nhận nhận thưởng
    ➜ Thay bằng link Form thật của bạn.
    ========================================================================== */
-const FORM_URL = 'https://forms.gle/';
+const FORM_URL = 'https://forms.gle/99aX6JYiddYe7dg4A';
 
 
 /* ==========================================================================
@@ -48,11 +48,11 @@ const IMAGE_DIFF     = 'assets/image-diff.svg';       // ảnh đã chỉnh sử
    ➜ Các số dưới đây chỉ khớp với 2 ảnh SVG placeholder. Hãy thay khi dùng ảnh thật.
    ========================================================================== */
 const DIFFERENCES = [
-  { xPercent: 78.0, yPercent: 16.0, radiusPercent: 7.0, char: 'T' },  // Mặt trăng (nhỏ hơn)
-  { xPercent: 25.0, yPercent: 50.3, radiusPercent: 5.5, char: 'E' },  // Đèn lồng (biến mất)
-  { xPercent: 48.0, yPercent: 23.7, radiusPercent: 5.5, char: 'S' },  // Chim (biến mất)
-  { xPercent: 14.0, yPercent: 14.0, radiusPercent: 5.5, char: 'T' },  // Ngôi sao vàng (xuất hiện thêm)
-  { xPercent: 68.0, yPercent: 84.7, radiusPercent: 6.0, char: '1' },  // Hoa sen (đổi màu)
+  { xPercent: 78.0, yPercent: 16.0, radiusPercent: 7.0, char: 'N' },  // Mặt trăng (nhỏ hơn)
+  { xPercent: 25.0, yPercent: 50.3, radiusPercent: 5.5, char: '0' },  // Đèn lồng (biến mất)
+  { xPercent: 48.0, yPercent: 23.7, radiusPercent: 5.5, char: 'B' },  // Chim (biến mất)
+  { xPercent: 14.0, yPercent: 14.0, radiusPercent: 5.5, char: 'U' },  // Ngôi sao vàng (xuất hiện thêm)
+  { xPercent: 68.0, yPercent: 84.7, radiusPercent: 6.0, char: 'G' },  // Hoa sen (đổi màu)
 ];
 
 
